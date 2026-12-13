@@ -5,7 +5,8 @@
   "main": "app.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node app.js"
+    "start": "node app.js",
+    "test:security": "node --test test/mongoose.test.cjs"
   },
   "author": "",
   "license": "ISC",
@@ -15,6 +16,9 @@
     "express": "^4.22.3",
     "express-sanitizer": "^1.0.5",
     "method-override": "^3.0.0",
-    "mongoose": "^6.13.13"
+    "mongoose": "^9.13.4"
+  },
+  "engines": {
+    "node": ">=20.19.0"
   }
 }
